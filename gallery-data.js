@@ -23,7 +23,7 @@ window.GALLERY_DATA = {
     {"src": "assets/galery/ds-live-06.png", "alt": "Live 06", "w": 735, "h": 735},
     {"src": "assets/galery/ds-live-07.jpg", "alt": "Live 07", "w": 1372, "h": 1147},
     {"src": "assets/galery/ds-live-08.png", "alt": "Live 08", "w": 664, "h": 1180},
-    {"src": "assets/galery/ds-live-09.JPG", "alt": "Live 09", "w": 632, "h": 843}
+    {"src": "assets/galery/ds-live-09.JPG", "alt": "Live 09", "w": 767, "h": 1024}
   ],
   "city": [
     {"src": "assets/galery/ds-tours-01.png", "alt": "03C_1975", "desc": "Coimbra. 1976", "w": 896, "h": 1152},
