@@ -369,7 +369,8 @@ const ALBUM_LINKS = {
     'Outback Memories': 'https://dreamsequence3.bandcamp.com/album/outback-memories',
     '70': 'https://dreamsequence3.bandcamp.com/album/70',
     'Oblivion': 'https://dreamsequence3.bandcamp.com/album/oblivion',
-    'Livestone': 'https://dreamsequence3.bandcamp.com/album/livestone'
+    'Livestone': 'https://dreamsequence3.bandcamp.com/album/livestone',
+    'Livestone II': 'https://dreamsequence3.bandcamp.com/album/livestone-ii'
 };
 
 window.playAlbum = (title) => {
